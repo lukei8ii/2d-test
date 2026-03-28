@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b25fb462b941a2a40ae1e290052741a2, type: 3}
+  m_Name: WoodSword
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponDefinition
+  weaponId: wood_sword
+  displayName: Wooden Sword
+  worldSprite: {fileID: 5789874280658644899, guid: 66d00baf8aac64c4aad78f981e8d100b, type: 3}
+  role: 0
+  requiresFreeOffHand: 0
+  gripLocalOffset: {x: -0.0036457777, y: -0.20781252}
+  rightEquippedRotationDegrees: 280
+  rightFlipXWhenEquipped: 1
+  rightFlipYWhenEquipped: 0
+  renderOnTopWhenFacingRight: 1
+  leftEquippedRotationDegrees: 80
+  leftFlipXWhenEquipped: 0
+  leftFlipYWhenEquipped: 0
+  renderOnTopWhenFacingLeft: 1
+  upEquippedRotationDegrees: -15
+  upFlipXWhenEquipped: 1
+  upFlipYWhenEquipped: 0
+  renderOnTopWhenFacingUp: 0
+  downEquippedRotationDegrees: 15
+  downFlipXWhenEquipped: 0
+  downFlipYWhenEquipped: 0
+  renderOnTopWhenFacingDown: 1
+  equippedLocalScale: {x: 0.75, y: 0.75}

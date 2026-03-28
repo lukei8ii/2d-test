@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b25fb462b941a2a40ae1e290052741a2, type: 3}
+  m_Name: WoodStaff
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponDefinition
+  weaponId: wood_staff
+  displayName: Wooden Staff
+  worldSprite: {fileID: -3671240662380257056, guid: 66d00baf8aac64c4aad78f981e8d100b, type: 3}
+  role: 0
+  requiresFreeOffHand: 1
+  gripLocalOffset: {x: 0, y: 0}
+  rightEquippedRotationDegrees: 75
+  rightFlipXWhenEquipped: 0
+  rightFlipYWhenEquipped: 0
+  renderOnTopWhenFacingRight: 1
+  leftEquippedRotationDegrees: 105
+  leftFlipXWhenEquipped: 0
+  leftFlipYWhenEquipped: 0
+  renderOnTopWhenFacingLeft: 1
+  upEquippedRotationDegrees: 105
+  upFlipXWhenEquipped: 0
+  upFlipYWhenEquipped: 0
+  renderOnTopWhenFacingUp: 0
+  downEquippedRotationDegrees: 105
+  downFlipXWhenEquipped: 0
+  downFlipYWhenEquipped: 0
+  renderOnTopWhenFacingDown: 1
+  equippedLocalScale: {x: 0.75, y: 0.75}

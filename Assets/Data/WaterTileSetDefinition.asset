@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43f27f556f194b289b403783ea8ddc1b, type: 3}
+  m_Name: WaterTileSetDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::WaterTileSetDefinition
+  landTile: {fileID: 11400000, guid: ffade4d05fdecdb428785e679db2e2ec, type: 2}
+  coastFullWaterTile: {fileID: 11400000, guid: 56612120c8f7b334497a4e528ef90e5f, type: 2}
+  coastSideTile: {fileID: 11400000, guid: f1104d06cc7d78b4aafdab48af658033, type: 2}
+  coastOuterCurveTile: {fileID: 11400000, guid: 99acf65927fbd8c48a760f79c7c580d1, type: 2}
+  coastInnerCurveTile: {fileID: 11400000, guid: b8e04c63bfbb7d44c96db6302ab130a9, type: 2}
+  thinRiverStraightTile: {fileID: 11400000, guid: efb4ac6d4c2fe1c4dbbf88f7fd6eb46f, type: 2}
+  thinRiverBendTile: {fileID: 11400000, guid: 2317da8a7f77227409c6d6fa95130235, type: 2}
+  thinRiverPondEndTile: {fileID: 11400000, guid: 0b9df60fd435ce54f91e6f578e83df37, type: 2}
+  wideRiverStraightTile: {fileID: 11400000, guid: 02e2890ae53b0a641a006513d34cee73, type: 2}
+  wideRiverBendTile: {fileID: 11400000, guid: 7517cb78e72358d45a4ffc03e7b0e9e4, type: 2}
+  wideRiverTIntersectionTile: {fileID: 11400000, guid: 6c06c7261dac1f44db31497731e952ce, type: 2}
+  wideRiverFourWayIntersectionTile: {fileID: 11400000, guid: fc1ba1de0c4a5194fb0d3e70069cb773, type: 2}
+  wideRiverRoundedEndTile: {fileID: 11400000, guid: 9ce8252483424454ab88adf2c0dfa02d, type: 2}
+  notes: Assign one canonical tile for each feature family. Coast tiles are rotated
+    for all sides/corners. Thin rivers use straight, bend, and pond-end tiles. Wide
+    rivers use straight, bend, T, 4-way, and rounded-end tiles.
