@@ -248,8 +248,6 @@ Suggested fields:
 - `Vector2Int wideRiverLengthRange`
 - `int wideRiverMinTurns`
 - `int wideRiverMaxTurns`
-- `int interiorSourceMarginTiles`
-- `int maxPlacementRetries`
 
 #### `ZoneWaterGenerator`
 

@@ -6,6 +6,8 @@ public class WaterTileSetDefinition : ScriptableObject
 {
     [Header("Base")]
     public TileBase landTile;
+    public TileBase lowlandGroundTile;
+    public TileBase deepWaterTile;
     
     [Header("Coast / Large Water")]
     public TileBase coastFullWaterTile;
@@ -39,6 +41,6 @@ public class WaterTileSetDefinition : ScriptableObject
     [Header("Preview Notes")]
     [TextArea(2, 6)]
     public string notes =
-        "Assign one canonical tile for each feature family. Coast tiles are rotated for all sides/corners. " +
+        "Assign one canonical tile for each feature family. Land tile is used for highland terrain, lowland and deep water can be rotated for variation. Coast tiles are rotated for all sides/corners. " +
         "Thin rivers use straight, bend, and pond-end tiles. Wide rivers use straight, bend, T, 4-way, and rounded-end tiles.";
 }

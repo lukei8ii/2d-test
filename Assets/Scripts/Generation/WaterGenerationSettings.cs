@@ -1,29 +1,27 @@
 using UnityEngine;
 
+public enum TopographyCoastSide
+{
+    Bottom,
+    Right,
+    Top,
+    Left,
+}
+
 [CreateAssetMenu(menuName = "Game/Generation/Water Generation Settings", fileName = "WaterGenerationSettings")]
 public class WaterGenerationSettings : ScriptableObject
 {
-    [Header("Coastline")]
-    public bool allowCoastline;
-    [Range(0, 100)] public int coastlineChancePercent = 25;
-    public int coastlineMinDepth = 4;
-    public int coastlineMaxDepth = 9;
+    [Header("Topography")]
+    public TopographyCoastSide coastSide = TopographyCoastSide.Bottom;
+    [Min(0.001f)] public float baseNoiseScale = 0.035f;
+    [Min(0.001f)] public float detailNoiseScale = 0.08f;
+    [Range(0f, 1f)] public float detailNoiseStrength = 0.35f;
+    [Range(0f, 1f)] public float coastFalloffStrength = 0.55f;
+    [Range(0f, 1f)] public float deepWaterThreshold = 0.24f;
+    [Range(0f, 1f)] public float shallowWaterThreshold = 0.34f;
+    [Range(0f, 1f)] public float lowlandThreshold = 0.58f;
+    [Min(0)] public int blurPasses = 1;
 
-    [Header("Thin River")]
-    public bool allowThinRiver = true;
-    [Range(0, 100)] public int thinRiverChancePercent = 40;
-    public Vector2Int thinRiverLengthRange = new Vector2Int(10, 26);
-    public int thinRiverMinTurns = 2;
-    public int thinRiverMaxTurns = 7;
-
-    [Header("Wide River")]
-    public bool allowWideRiver = true;
-    [Range(0, 100)] public int wideRiverChancePercent = 35;
-    public Vector2Int wideRiverLengthRange = new Vector2Int(10, 28);
-    public int wideRiverMinTurns = 1;
-    public int wideRiverMaxTurns = 5;
-
-    [Header("Shared Rules")]
-    public int interiorSourceMarginTiles = 4;
-    public int maxPlacementRetries = 24;
+    [Header("Rivers")]
+    [Min(1)] public int riverFlowThreshold = 40;
 }

@@ -3,7 +3,22 @@ guid: 43f27f556f194b289b403783ea8ddc1b
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2
-  defaultReferences: []
+  defaultReferences:
+  - landTile: {instanceID: 0}
+  - lowlandGroundTile: {instanceID: 0}
+  - deepWaterTile: {instanceID: 0}
+  - coastFullWaterTile: {instanceID: 0}
+  - coastSideTile: {instanceID: 0}
+  - coastOuterCurveTile: {instanceID: 0}
+  - coastInnerCurveTile: {instanceID: 0}
+  - thinRiverStraightTile: {instanceID: 0}
+  - thinRiverBendTile: {instanceID: 0}
+  - thinRiverPondEndTile: {instanceID: 0}
+  - wideRiverStraightTile: {instanceID: 0}
+  - wideRiverBendTile: {instanceID: 0}
+  - wideRiverTIntersectionTile: {instanceID: 0}
+  - wideRiverFourWayIntersectionTile: {instanceID: 0}
+  - wideRiverRoundedEndTile: {instanceID: 0}
   executionOrder: 0
   icon: {instanceID: 0}
   userData: 

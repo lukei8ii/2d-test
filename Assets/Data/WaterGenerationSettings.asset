@@ -12,19 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f31a9e1b5a44422cb2fa1e0ddafc7d30, type: 3}
   m_Name: WaterGenerationSettings
   m_EditorClassIdentifier: Assembly-CSharp::WaterGenerationSettings
-  allowCoastline: 0
-  coastlineChancePercent: 25
-  coastlineMinDepth: 4
-  coastlineMaxDepth: 9
-  allowThinRiver: 1
-  thinRiverChancePercent: 100
-  thinRiverLengthRange: {x: 10, y: 26}
-  thinRiverMinTurns: 2
-  thinRiverMaxTurns: 7
-  allowWideRiver: 0
-  wideRiverChancePercent: 35
-  wideRiverLengthRange: {x: 10, y: 28}
-  wideRiverMinTurns: 1
-  wideRiverMaxTurns: 5
-  interiorSourceMarginTiles: 4
-  maxPlacementRetries: 24
+  coastSide: 0
+  baseNoiseScale: 0.035
+  detailNoiseScale: 0.08
+  detailNoiseStrength: 0.35
+  coastFalloffStrength: 0.55
+  deepWaterThreshold: 0.24
+  shallowWaterThreshold: 0.34
+  lowlandThreshold: 0.58
+  blurPasses: 1
+  riverFlowThreshold: 40
